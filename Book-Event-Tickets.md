@@ -23,7 +23,7 @@ They have a wide range of premium tickets for the hottest concerts and venues. I
 There aim at PremiumTicketDeals.Com is the give you the best deals on cheap event tickets whether it's for concerts, sports games, and theater musicals. They specialize in offering tickets of all sorts and varieties including those for sold-out events.
 
 
-One of the biggest scares right now is fraud through ticket sales from private parties. This has existed for as long as ticket dealings have been around. Using [book event ticket](www.way.com) networks like ours provides comfort and security for every purchase. All of our tickets are screened and validated prior to posting to maintain the highest customer satisfaction possible.
+One of the biggest scares right now is fraud through ticket sales from private parties. This has existed for as long as ticket dealings have been around. Using [book event ticket](https://www.way.com/landing) networks like ours provides comfort and security for every purchase. All of our tickets are screened and validated prior to posting to maintain the highest customer satisfaction possible.
 One of our biggest advantages is that they deal directly with ticket network which gives you an array of cheap event tickets to choose from. Since the pools of tickets, we are offering come from massively purchased bulk discounted bundles the savings get passed onto you, the consumer. There’s really no need to settle for overpriced ticket scalpers when you can attain cheap event tickets from us for far less than other ticket sources.
 
 
