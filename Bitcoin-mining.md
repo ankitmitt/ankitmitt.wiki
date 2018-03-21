@@ -1,26 +1,16 @@
-# What is Bitcoin mining contract?
+# What is a Bitcoin Mining Contract?
 
+A Bitcoin mining contract has been compared with web hosting because both depend on renting server resources. With web hosting, you’re renting the storage and bandwidth, while with Bitcoin mining you’re renting the processing power of the server. Both are economical because they save you from having to purchase the expensive server hardware yourself. It’s also economical in the sense that you aren’t required to provide the electricity or maintenance for the hardware.
 
-Bitcoin mining contract is similar to web hosting. In the year 1995, you rent the machine's space to host websites for you. In the modern day, you rent the machine's speed to mine Bitcoins for you without the needs of buying any Bitcoin mining machines.
+People mine Bitcoin today to make profits, but their real goal is in the future as they believe the value of Bitcoin will continue to increase by 1,000s of a percent. The problem many new prospective miners face is that the Bitcoin mining hardware is quite expensive, not to mention the cost of electricity to power these machines. There is also the lead time to build the machines, which means even if you buy a Bitcoin miner today, you might not receive it for several months.
 
+The difficulty of mining Bitcoin rises every month, and at current Bitcoin prices, it can be very difficult to make a profit. And that’s where Bitcoin cloud mining comes in. This novel approach is a way to [unblock](https://unblock.net/) the barriers to entry for new Bitcoin mining entrepreneurs. Bitcoin cloud mining allows anyone to rent the mining power of powerful Bitcoin mining hardware. This avoids the costly setup and maintenance of the servers, while still allowing for some Bitcoin profits, which can grow as the price of Bitcoin rises.
 
-Most people mine Bitcoin because they are betting on the value of Bitcoin will go up millions of dollars in the future. Bitcoin mining hardware extremely expensive. If you purchase a bitcoin miner today chances are you won't receive it until the end of next year. The electric cost to run the hardware is also expensive. Bitcoin difficulty on the rise every month it's hard for you to break even or make any profit.They are [unblock](https://unblock.net/) to Bitcoin. Not to mention, most people do not have thousands of dollars to spend to purchase a bitcoin mining machines. Our business model is very simple, we let our customers pool the money together by purchasing fractional shares of Bitcoin mining power. The industry standard price is around $80 per Gh/s. Our business model reduced the price down to only $10 per Gh/s. It's better to purchase a bitcoin mining contract from us and start mining Bitcoin soon. You do not need to purchase any Bitcoin miners to host with us.
+One innovative new company is called CryptoCurrency. They are an LLC located in Illinois and have made it easier than ever to get started with Bitcoin mining. Where the standard industry cost of renting mining power is $80 per Gh/s, CryptoCurrency has found a way to reduce this cost to just $10 per Gh/s, making Bitcoin mining profitable once more.
 
-
-You can verify our company by going to this Illinois Corporation Search website. Then search for our company name CryptoCurrency
-
-
-CryptoCurrency Inc. is a new startup company own by His Majesty The King Cuong V Truong. This new company can definitely use your support. Thank you!. CryptoCurrency Inc. ultimate goal is to encourage 7+ billion people worldwide to use cryptocurrency as their national currency.
-
-
-**Benefits of buying Bitcoin mining contract?**
-
-
-* Save hundreds of dollars a month in electricity cost
-
-
+## Benefits of buying Bitcoin mining contract
+* Save hundreds of dollars a month in electricity cost.
 * Save thousands of dollars in hardware cost.
+* Profit from Bitcoin
 
-
-**For example**: If the current difficulty is 267,731,249 and you paid for 2 Gh/s mining contract, you will receive 0.0038 BTC each day. The amount of Bitcoin you receive is automatically adjusted based on the current difficulty. Your goal is to save up as much BTC as you can, and sell them later on for huge profits.
-
+For example: If the current difficulty is 267,731,249 and you paid for 2 Gh/s mining contract, you will receive 0.0038 BTC each day. The amount of Bitcoin you receive is automatically adjusted based on the current difficulty. Your goal is to save up as much BTC as you can, and sell them later on for huge profits.
