@@ -7,7 +7,7 @@ Some business people are of the mind that it doesn’t matter how many Facebook 
 
 The 1 billion Facebook users out there make up the largest market – cohesive market – that our planet has ever housed. If you have a product to sell, or a service to promote, you want to be sure that you are not getting lost among the throngs of electronic sellers and servers out there. The best way to do this is to make sure that you are buying high numbers of Facebook comments. Why?
 
-The statistics show that the more you [buy Facebook comments](https://buyrealsocial.com/facebook/comments-fb/), the more you get. So, pages or products or services that have a high number of comments are more likely to continue to get comments than those who have not, thus far, gathered a respectable number of comments.
+The statistics show that the more you buy Facebook comments from https://buyrealsocial.com/facebook/comments-fb/, the more you get. So, pages or products or services that have a high number of comments are more likely to continue to get comments than those who have not, thus far, gathered a respectable number of comments.
 
 If you have been struggling to get a solid base of Facebook comments that you can build on, you could buy some comments. Seriously. There are countless spaces online where you can get Facebook comments - even cheap Facebook comments. Here are some tips to help you get started. You’ll be swimming in Facebook comments before you can say, “Why is everybody ignoring my awesome Facebook page?”
 
