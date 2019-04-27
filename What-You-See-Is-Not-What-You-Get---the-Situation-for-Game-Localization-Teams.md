@@ -1,0 +1,15 @@
+The text on your game screens is not the "WYSIWYG" text you would normal think - it is really an integral part of the game itself, and they can come into play only with characters, specific scenarios, and all other elements in the games. Most of the 3A game localizations are usually carried out in synchronization with the game development progress, and the localizers or translators cannot see or experience the game plots, pictures, music as the actual players would in a later stage, so most of the translators are actually exposed to only 75% to the information perceived by the players, as all they have in hand are just a story outline and thousands of lines of standalone gaming text. 
+
+
+On the premise of this, what increases difficulty further is the quality issue of the text itself from the game developers. Let's take the Chinese localization industry as an example. The text provided by each developer will be different, but as anyone who pays a little attention to Chinese text elements will know, a tidy text will directly determine the quality of Chinese localization. Japanese game makers are very careful in this regard. They will arrange the text in order and clearly mark the tone and expression of the characters in the game. Such a nicely organized piece of text can solve most misunderstanding errors.
+
+
+For the highly successful Pokemon II, the Simplified Chinese and Traditional Chinese version assumed some different changes - they got high level of localization quality, with considerations to the differences in the daily languages in both Mainland China and Taiwan. 
+
+
+European and American developers general put less emphasis on Chinese version production, and there are few vendors who will realize that the proper organization of game text will directly decide localization quality - they tend to just send the in-game text to the localization group, the consequence is, the [whole localization team](https://www.actranslation.com/mandarin/english-chinese.htm) was stuck into a dilemma. In addition to this, some teams even directly used the machine to take care of the translation tasks. 
+
+
+The Reverse Umpire series is AVG in full text, which may be a pleasure for players, but surely a nightmare for translators.
+
+Except for some big commercial game localization teams, most of the private amateur teams find them in a more difficult situation. Many of the games they were responsible for were in Japanese language, with each game averaging about one million words of text. Most of them translate the text as a leisure time hobbies. The salary they get is very low. Extracted from cracking in the game at the same time, the text usually becomes extremely messy. For example, the text of the Reverse Umpire is out-of-order, and the work volume is huge and overwhelming. In addition, the solution preparation and personnel pairing had also be the reason for all the challenges. The only lucky thing is that most of the members of the Chinese group are the hardcore players of this type of game, and their understanding of the game culture is beyond the ordinary Chinese team, which made this job just possible.
